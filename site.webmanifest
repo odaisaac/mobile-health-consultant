@@ -1,0 +1,15 @@
+{
+  "name": "Mobile Health Consultant",
+  "short_name": "MHC",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A2A5E",
+  "theme_color": "#0A2A5E",
+  "icons": [
+    {
+      "src": "assets/icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
