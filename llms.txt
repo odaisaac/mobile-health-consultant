@@ -1,32 +1,51 @@
 # Mobile Health Consultant
 
-> Personal health consultations, vital signs check-ups, QRMA wellness screening, practical nutrition guidance, and a 6-month certificate course in Mobile Health Consulting across Owerri, Port Harcourt, and Minna, Nigeria.
+> Personal health consultations, vital signs check-ups, QRMA wellness screening, practical Nigerian nutrition guidance, nutritional products (Sugar Powder Solution), and a 6-month certificate course in Mobile Health Consulting across Owerri, Port Harcourt, and Minna, Nigeria.
 
-## Leadership
-- **Lead Practitioner & Educator:** Rev. Sr. Marcellina Nneji
-- **Published Guide:** *Using the Quantum Resonance Magnetic Analyzer with a Nutritional Food Plan*
+- **Website:** https://mobile-health-consultant.vercel.app/
 - **WhatsApp / Phone:** +234 705 462 8347 (0705 462 8347)
 - **Email:** nnejimarcellina619@gmail.com
 - **Facebook:** https://www.facebook.com/profile.php?id=61595422268049
 
+## Founder & Lead Practitioner: Rev. Sr. Marcellina Nneji
+Rev. Sr. Marcellina Nneji is a Nigerian wellness practitioner, community health educator, and author. She leads Mobile Health Consultant across Owerri, Port Harcourt, and Minna, combining unrushed one-on-one consultations, vital signs checks (blood pressure and blood sugar), and responsible QRMA wellness screening with practical, budget-friendly Nigerian meal planning. She emphasizes clear professional boundaries—never making cure claims, never jumping to unsupported conclusions, and recommending standard laboratory tests and qualified medical doctors whenever indicated.
+
+## Published Book by Rev. Sr. Marcellina Nneji
+- **Title:** *Using the Quantum Resonance Magnetic Analyzer with a Nutritional Food Plan*
+- **Author:** Rev. Sr. Marcellina Nneji
+- **How to Buy:** Message Mobile Health Consultant on WhatsApp at **+234 705 462 8347** (`https://wa.me/2347054628347?text=Hello%20Mobile%20Health%20Consultant%2C%20I%20would%20like%20to%20buy%20Rev.%20Sr.%20Marcellina%E2%80%99s%20book%3A%20Using%20the%20Quantum%20Resonance%20Magnetic%20Analyzer%20with%20a%20Nutritional%20Food%20Plan.`) for pricing, pickup, or delivery in Owerri, Port Harcourt, or Minna.
+- **Book Structure (8 Chapters):**
+  1. *Understanding the Quantum Resonance Magnetic Analyzer* — What the device measures, scanning process, and understanding limits of wellness screening.
+  2. *Preparing for a Responsible Wellness Assessment* — Client history, lifestyle questions, consistent operation, and avoiding unsupported diagnosis.
+  3. *Reading Reports with Care* — Looking for patterns without jumping to conclusions, comparing with diet/lifestyle history, and knowing when to recommend medical review and standard lab tests.
+  4. *From Wellness Information to Food Planning* — Food groups, nutrient needs, and building a practical Nigerian food plate.
+  5. *Planning Meals with Nigerian Foods* — Affordable sources of protein, fibre, healthy fats, vegetables, fruits, tubers, grains, legumes, and portion/meal timing.
+  6. *Food Planning for Common Wellness Concerns* — Supporting healthy weight, energy balance, heart and metabolic health, and digestive comfort.
+  7. *Monitoring Progress Responsibly* — Food diaries, symptom tracking, and professional referral/collaboration boundaries.
+  8. *Building a Sustainable Nutrition Routine* — Weekly meal plans for real Nigerian homes, shopping and cooking on a budget.
+
 ## Services
-- Personal Health Consultation (one-on-one health history, lifestyle, and nutrition advice)
-- Vital Signs Check-up (blood pressure and blood sugar checks)
-- QRMA Wellness Screening (Quantum Resonance Magnetic Analyzer sessions with responsible report review)
-- Nutrition & Lifestyle Guidance (practical Nigerian meal planning)
+- **Personal Health Consultation:** Confidential one-on-one review of health history, meals, and daily habits.
+- **Vital Signs Check-up:** Blood pressure and blood sugar checks (8:00 AM – 12:00 noon).
+- **QRMA Wellness Screening:** Quantum Resonance Magnetic Analyzer sessions with responsible report review.
+- **Nutrition & Lifestyle Plan:** Realistic, affordable Nigerian meal choices alongside any doctor's treatment.
 
-## Product
-- **Sugar Powder Solution:** Available from our nutritional products range. Current pricing and orders are handled directly via WhatsApp (+234 705 462 8347) for collection or delivery inquiry in Owerri, Port Harcourt, and Minna.
+## Nutritional Product: Sugar Powder Solution
+- **Overview:** Signature nutritional blend from the Mobile Health Consultant range designed to fit into a daily routine alongside a balanced diet.
+- **How to Order:** Message **0705 462 8347** on WhatsApp with quantity and city for current pricing and pickup/delivery in Owerri, Port Harcourt, or Minna.
 
-## 6-Month Certificate Course (Minna)
+## 6-Month Certificate Course in Mobile Health Consulting (Minna)
 - **Schedule:** Fridays & Saturdays, 8:00 AM – 9:00 AM
 - **Venue:** IBB Guest House, opp. Transfari, Minna, Niger State
-- **Topics:** Mobile health consulting, vital signs (blood pressure, blood sugar, malaria test), QRMA operation, health education and counselling, community outreach, and enterprise skills.
+- **Curriculum:** Mobile health consulting, vital signs (blood pressure, blood sugar, malaria test), QRMA operation, health education & counselling, community outreach, and enterprise skills.
+- **Enrolment:** Send `"COURSE"` on WhatsApp to **0705 462 8347**.
 
 ## Locations & Hours
 - **Owerri:** NeoLife Nigeria Owerri Office, FMBN Building, 2 Tetlow Road (off Bank Road) — Mon–Fri, 8:00 AM – 12:00 noon
 - **Port Harcourt:** Rumuokoro, beside FCMB Bank — Mon–Sat, 8:00 AM – 12:00 noon
 - **Minna:** Check-ups & consultations — Mon–Sat, 8:00 AM – 12:00 noon
 
-## Medical Disclaimer
-This is not a substitute for medical advice. Consult a qualified health professional.
+## Legal & Medical Notice
+- Privacy Policy: https://mobile-health-consultant.vercel.app/privacy-policy
+- Terms & Conditions: https://mobile-health-consultant.vercel.app/terms
+- Wellness consultations, screenings, educational materials, and nutritional products are not a substitute for medical diagnosis or treatment; consult a qualified health professional when needed.

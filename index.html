@@ -12,20 +12,26 @@
   <!-- Google Search Console Verification: replace YOUR_GSC_VERIFICATION_CODE when connecting your domain -->
   <meta name="google-site-verification" content="YOUR_GSC_VERIFICATION_CODE">
 
-  <!-- Canonical URL: update to your final custom domain or Vercel URL -->
-  <link rel="canonical" href="https://mobilehealthconsultant.vercel.app/">
+  <!-- Canonical URL: update if you connect a custom domain -->
+  <link rel="canonical" href="https://mobile-health-consultant.vercel.app/">
 
   <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_NG">
+  <meta property="og:url" content="https://mobile-health-consultant.vercel.app/">
   <meta property="og:site_name" content="Mobile Health Consultant">
   <meta property="og:title" content="Mobile Health Consultant — Your Health, Our Priority">
   <meta property="og:description" content="Personal health advice, vital check-ups (8 AM – 12 noon), Sugar Powder Solution, and a 6-month certificate course in Minna. Chat on WhatsApp: 0705 462 8347.">
-  <meta property="og:image" content="assets/og-cover.png">
+  <meta property="og:image" content="https://mobile-health-consultant.vercel.app/assets/og-cover.png">
+  <meta property="og:image:secure_url" content="https://mobile-health-consultant.vercel.app/assets/og-cover.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mobile Health Consultant — Your health, our priority">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Mobile Health Consultant — Your Health, Our Priority">
   <meta name="twitter:description" content="Personal health consultations, check-ups, and training in Owerri, Port Harcourt &amp; Minna.">
-  <meta name="twitter:image" content="assets/og-cover.png">
+  <meta name="twitter:image" content="https://mobile-health-consultant.vercel.app/assets/og-cover.png">
 
   <!-- Icons & Manifest -->
   <link rel="icon" type="image/png" href="assets/icon.png">
@@ -119,6 +125,20 @@
         "jobTitle": "Wellness Practitioner & Health Educator",
         "worksFor": { "@id": "https://mobilehealthconsultant.vercel.app/#organization" },
         "description": "Lead practitioner at Mobile Health Consultant and author of 'Using the Quantum Resonance Magnetic Analyzer with a Nutritional Food Plan'."
+      },
+      {
+        "@type": "Book",
+        "name": "Using the Quantum Resonance Magnetic Analyzer with a Nutritional Food Plan",
+        "author": { "@id": "https://mobilehealthconsultant.vercel.app/#founder" },
+        "publisher": { "@id": "https://mobilehealthconsultant.vercel.app/#organization" },
+        "inLanguage": "en",
+        "description": "An 8-chapter practical guide to responsible QRMA wellness screening, reading reports without jumping to unsupported conclusions, and building sustainable Nigerian meal plans on a budget.",
+        "offers": {
+          "@type": "Offer",
+          "availability": "https://schema.org/InStock",
+          "priceCurrency": "NGN",
+          "url": "https://wa.me/2347054628347?text=Hello%20Mobile%20Health%20Consultant%2C%20I%20would%20like%20to%20buy%20Rev.%20Sr.%20Marcellina%E2%80%99s%20book%3A%20Using%20the%20Quantum%20Resonance%20Magnetic%20Analyzer%20with%20a%20Nutritional%20Food%20Plan."
+        }
       },
       {
         "@type": "Course",
@@ -505,7 +525,10 @@
             </li>
           </ul>
 
-          <a href="#book" class="btn btn--primary">Speak With Rev. Sr. Marcellina</a>
+          <div class="hero-ctas">
+            <a href="#book" class="btn btn--primary">Speak With Rev. Sr. Marcellina</a>
+            <a href="https://wa.me/2347054628347?text=Hello%20Mobile%20Health%20Consultant%2C%20I%20would%20like%20to%20buy%20Rev.%20Sr.%20Marcellina%E2%80%99s%20book%3A%20Using%20the%20Quantum%20Resonance%20Magnetic%20Analyzer%20with%20a%20Nutritional%20Food%20Plan." target="_blank" rel="noopener" class="btn btn--outline-navy">Buy Her Book on WhatsApp</a>
+          </div>
         </div>
       </div>
     </section>
@@ -674,6 +697,7 @@
                 <select id="f-service" name="service" required>
                   <option value="Health Consultation & Check-up">Health Consultation &amp; Check-up</option>
                   <option value="Sugar Powder Solution (Price & Order)">Sugar Powder Solution (Price &amp; Order)</option>
+                  <option value="Book: QRMA & Nutritional Food Plan">Book: QRMA &amp; Nutritional Food Plan</option>
                   <option value="6-Month Certificate Course (Minna)">6-Month Certificate Course (Minna)</option>
                   <option value="QRMA Wellness Screening">QRMA Wellness Screening</option>
                   <option value="General Health Enquiry">General Health Enquiry</option>
@@ -808,7 +832,11 @@
 
       <div class="footer-bottom">
         <span>© <span id="year"></span> Mobile Health Consultant. All rights reserved.</span>
-        <span>This is not a substitute for medical advice. Consult a qualified health professional.</span>
+        <span class="footer-legal">
+          <a href="/privacy-policy">Privacy Policy</a>
+          <span aria-hidden="true">·</span>
+          <a href="/terms">Terms &amp; Conditions</a>
+        </span>
       </div>
     </div>
   </footer>

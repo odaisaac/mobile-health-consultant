@@ -1540,6 +1540,17 @@ h1, h2, h3, h4 {
   color: #9EB7DF;
 }
 
+.footer-legal {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-legal a:hover {
+  color: var(--sky);
+  text-decoration: underline;
+}
+
 /* ---------- Floating WhatsApp Button ---------- */
 .wa-float {
   position: fixed;
