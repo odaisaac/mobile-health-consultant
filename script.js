@@ -88,7 +88,7 @@
     '.hours-card',
     '.step-card',
     '.about-media',
-    '.product-card',
+    '.product-item',
     '.loc-card',
     '.booking-wrap',
     '.faq-item'
@@ -208,11 +208,11 @@
     if (mode === 'scroll') {
       popupBadge.textContent = 'Ready When You Are';
       popupTitle.textContent = 'Book Your Morning Check-up or Order Today';
-      popupDesc.textContent = 'You’ve seen how we work. Message Rev. Sr. Marcellina’s team on WhatsApp to reserve an 8 AM – 12 noon slot or get Sugar Powder Solution pricing.';
+      popupDesc.textContent = 'You’ve seen how we work. Message Rev. Sr. Marcellina’s team on WhatsApp to reserve an 8 AM – 12 noon slot or get pricing on our wellness products.';
     } else {
       popupBadge.textContent = 'Before You Go · 8 AM – 12 Noon';
       popupTitle.textContent = 'Wait — Know Your Numbers This Week';
-      popupDesc.textContent = 'Have a quick question about blood pressure, blood sugar checks, Sugar Powder Solution, or the Minna course? Chat with us directly on WhatsApp.';
+      popupDesc.textContent = 'Have a quick question about blood pressure, blood sugar checks, Vitamin B Complex, Organic Fruits Elite Extra, Organic Castor Oil, or the Minna course? Chat with us directly on WhatsApp.';
     }
 
     popup.classList.add('is-open');

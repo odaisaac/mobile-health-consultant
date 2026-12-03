@@ -1165,87 +1165,112 @@ h1, h2, h3, h4 {
   aspect-ratio: 16 / 9;
 }
 
-/* ---------- Product Spotlight (Sugar Powder Solution) ---------- */
-.product-card {
+/* ---------- Nutritional & Wellness Products Grid ---------- */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  gap: 22px;
+}
+
+.product-item {
   background: var(--white);
   border: 1px solid var(--line);
-  border-radius: var(--radius-xl);
-  padding: clamp(22px, 3.5vw, 40px);
-  box-shadow: var(--shadow-md);
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
-  gap: clamp(24px, 4vw, 44px);
-  align-items: center;
-}
-
-.product-img {
-  background: var(--ice);
   border-radius: var(--radius-lg);
   overflow: hidden;
-  aspect-ratio: 1 / 1;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.26s var(--ease-out), box-shadow 0.26s var(--ease-out), border-color 0.26s ease;
 }
 
-.product-img img {
+.product-item:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+  border-color: #B4CEF5;
+}
+
+.product-thumb {
+  background: var(--white);
+  padding: 20px;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid var(--line);
+  overflow: hidden;
+}
+
+.product-thumb img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  transition: transform 0.55s var(--ease-out);
+  object-fit: contain;
+  transition: transform 0.45s var(--ease-out);
 }
 
-.product-card:hover .product-img img {
+.product-item:hover .product-thumb img {
   transform: scale(1.04);
 }
 
-.order-steps {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 165px), 1fr));
-  gap: 12px;
-  margin: 22px 0;
+.product-body {
+  padding: clamp(20px, 2.5vw, 26px);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex-grow: 1;
 }
 
-.order-step {
-  background: var(--ice);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-sm);
-  padding: 15px;
-}
-
-.order-step b {
-  display: inline-flex;
-  width: 26px;
-  height: 26px;
-  border-radius: 8px;
-  background: var(--blue);
-  color: var(--white);
+.product-tag {
+  align-self: flex-start;
   font-family: var(--f-display);
-  font-size: 12px;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 8px;
-}
-
-.order-step strong {
-  display: block;
-  font-size: var(--t-sm);
-  margin-bottom: 4px;
-}
-
-.order-step span {
-  font-size: var(--t-xs);
-  color: var(--slate);
-  line-height: 1.4;
-  display: block;
-}
-
-.disclaimer-note {
-  margin-top: 16px;
-  padding: 10px 14px;
-  border-left: 3px solid var(--blue);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--blue);
   background: var(--ice);
-  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
-  font-size: var(--t-xs);
-  font-weight: 600;
+  padding: 5px 11px;
+  border-radius: 999px;
+}
+
+.product-body h3 {
+  font-size: var(--t-h3);
+  font-weight: 800;
+}
+
+.product-body p {
+  margin: 0;
   color: var(--slate);
+  font-size: var(--t-sm);
+}
+
+.product-benefits {
+  list-style: none;
+  margin: 4px 0 12px;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+  font-size: 0.875rem;
+  color: var(--navy);
+  font-weight: 500;
+  flex-grow: 1;
+}
+
+.product-benefits li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.product-benefits li::before {
+  content: "✓";
+  color: var(--blue);
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.product-body .btn {
+  width: 100%;
+  margin-top: auto;
 }
 
 /* ---------- Locations ---------- */
