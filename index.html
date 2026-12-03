@@ -43,6 +43,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
   <link rel="stylesheet" href="styles.css">
 
   <!-- Google Analytics 4 (GA4): uncomment and replace G-XXXXXXXXXX with your Measurement ID
@@ -214,6 +215,18 @@
           "availability": "https://schema.org/InStock",
           "priceCurrency": "NGN",
           "url": "https://wa.me/2347054628347?text=Hello%20Mobile%20Health%20Consultant%2C%20please%20share%20the%20price%20and%20order%20details%20for%20Organic%20Nature%20Oil%20(Castor%20Oil)."
+        }
+      },
+      {
+        "@type": "Product",
+        "name": "Sugar Powder Solution",
+        "description": "Signature nutritional blend from the Mobile Health Consultant range supporting balanced daily nutrition and healthy everyday energy alongside a wholesome diet.",
+        "brand": { "@id": "https://mobilehealthconsultant.vercel.app/#organization" },
+        "offers": {
+          "@type": "Offer",
+          "availability": "https://schema.org/InStock",
+          "priceCurrency": "NGN",
+          "url": "https://wa.me/2347054628347?text=Hello%20Mobile%20Health%20Consultant%2C%20please%20share%20the%20price%20and%20order%20details%20for%20Sugar%20Powder%20Solution."
         }
       },
       {
@@ -604,75 +617,118 @@
       </div>
     </section>
 
-    <!-- ================= PRODUCTS SECTION ================= -->
-    <section class="section section--ice" id="products">
+    <!-- ================= PRODUCTS SECTION (SWIPER SLIDER) ================= -->
+    <section class="section section--ice products-section" id="products">
       <div class="container">
-        <div class="section-head section-head--center">
-          <span class="eyebrow">Nutritional &amp; Wellness Range</span>
-          <h2>Targeted Organic &amp; Nutritional Products</h2>
-          <p>Quality wellness supplements and cold-pressed oils—message us on WhatsApp for current pricing and delivery in Lagos, Owerri, Port Harcourt, or Minna.</p>
+        <div class="products-header">
+          <div class="section-head" style="margin-bottom: 0;">
+            <span class="eyebrow">Nutritional &amp; Wellness Range</span>
+            <h2>Targeted Organic &amp; Nutritional Products</h2>
+            <p>Swipe or use the arrows to explore our range—message us on WhatsApp for current pricing and delivery in Lagos, Owerri, Port Harcourt, or Minna.</p>
+          </div>
+
+          <div class="slider-nav" aria-label="Product slider controls">
+            <button type="button" class="slider-btn" id="products-prev" aria-label="Previous product">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+            </button>
+            <button type="button" class="slider-btn" id="products-next" aria-label="Next product">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </div>
         </div>
 
-        <div class="products-grid">
-          <article class="product-item">
-            <div class="product-thumb">
-              <img src="assets/product-vitamin-b.jpg" alt="Vitamin B Complex 60 Tablets for Chronic Feet Pain and Nerve Health">
+        <div class="swiper products-swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <article class="product-item">
+                <div class="product-thumb">
+                  <img src="assets/product-vitamin-b.jpg" alt="Vitamin B Complex 60 Tablets for Chronic Feet Pain and Nerve Health">
+                </div>
+                <div class="product-body">
+                  <span class="product-tag">60 Tablets · Nerve &amp; Energy</span>
+                  <h3>Vitamin B Complex</h3>
+                  <p>Formulated for nerve health, chronic feet pain relief, healthy circulation, and daily vitality.</p>
+                  <ul class="product-benefits">
+                    <li>Supports nerve health</li>
+                    <li>Relieves chronic feet pain</li>
+                    <li>Improves blood circulation</li>
+                    <li>Boosts energy &amp; vitality</li>
+                  </ul>
+                  <a href="https://wa.me/2347054628347?text=Hello%20Mobile%20Health%20Consultant%2C%20please%20share%20the%20price%20and%20ordering%20details%20for%20Vitamin%20B%20Complex." target="_blank" rel="noopener" class="btn btn--primary">
+                    Get Price &amp; Order
+                  </a>
+                </div>
+              </article>
             </div>
-            <div class="product-body">
-              <span class="product-tag">60 Tablets · Nerve &amp; Energy</span>
-              <h3>Vitamin B Complex</h3>
-              <p>Formulated for nerve health, chronic feet pain relief, healthy circulation, and daily vitality.</p>
-              <ul class="product-benefits">
-                <li>Supports nerve health</li>
-                <li>Relieves chronic feet pain</li>
-                <li>Improves blood circulation</li>
-                <li>Boosts energy &amp; vitality</li>
-              </ul>
-              <a href="https://wa.me/2347054628347?text=Hello%20Mobile%20Health%20Consultant%2C%20please%20share%20the%20price%20and%20ordering%20details%20for%20Vitamin%20B%20Complex." target="_blank" rel="noopener" class="btn btn--primary">
-                Get Price &amp; Order
-              </a>
-            </div>
-          </article>
 
-          <article class="product-item">
-            <div class="product-thumb">
-              <img src="assets/product-organic-fruits.jpg" alt="Organic Fruits Elite Extra for Blood Sugar, HBP and Kidney Detoxification">
+            <div class="swiper-slide">
+              <article class="product-item">
+                <div class="product-thumb">
+                  <img src="assets/product-organic-fruits.jpg" alt="Organic Fruits Elite Extra for Blood Sugar, HBP and Kidney Detoxification">
+                </div>
+                <div class="product-body">
+                  <span class="product-tag">HBP · Blood Sugar · Detox</span>
+                  <h3>Organic Fruits Elite Extra</h3>
+                  <p>Rich botanical fruit blend supporting cardiovascular wellness, blood pressure, and organ detoxification.</p>
+                  <ul class="product-benefits">
+                    <li>Supports blood sugar &amp; cholesterol balance</li>
+                    <li>Cardiovascular &amp; HBP regulation support</li>
+                    <li>Liver &amp; kidney detoxification</li>
+                    <li>Nutrient assimilation &amp; anti-aging</li>
+                  </ul>
+                  <a href="https://wa.me/2347054628347?text=Hello%20Mobile%20Health%20Consultant%2C%20please%20share%20the%20price%20and%20ordering%20details%20for%20Organic%20Fruits%20Elite%20Extra." target="_blank" rel="noopener" class="btn btn--primary">
+                    Get Price &amp; Order
+                  </a>
+                </div>
+              </article>
             </div>
-            <div class="product-body">
-              <span class="product-tag">HBP · Blood Sugar · Detox</span>
-              <h3>Organic Fruits Elite Extra</h3>
-              <p>Rich botanical fruit blend supporting cardiovascular wellness, blood pressure, and organ detoxification.</p>
-              <ul class="product-benefits">
-                <li>Supports blood sugar &amp; cholesterol balance</li>
-                <li>Cardiovascular &amp; HBP regulation support</li>
-                <li>Liver &amp; kidney detoxification</li>
-                <li>Nutrient assimilation &amp; anti-aging</li>
-              </ul>
-              <a href="https://wa.me/2347054628347?text=Hello%20Mobile%20Health%20Consultant%2C%20please%20share%20the%20price%20and%20ordering%20details%20for%20Organic%20Fruits%20Elite%20Extra." target="_blank" rel="noopener" class="btn btn--primary">
-                Get Price &amp; Order
-              </a>
-            </div>
-          </article>
 
-          <article class="product-item">
-            <div class="product-thumb">
-              <img src="assets/product-castor-oil.jpg" alt="Organic Nature Oil 100% Pure Cold-Pressed Castor Oil">
+            <div class="swiper-slide">
+              <article class="product-item">
+                <div class="product-thumb">
+                  <img src="assets/product-castor-oil.jpg" alt="Organic Nature Oil 100% Pure Cold-Pressed Castor Oil">
+                </div>
+                <div class="product-body">
+                  <span class="product-tag">100% Cold-Pressed · Hexane-Free</span>
+                  <h3>Organic Nature Castor Oil</h3>
+                  <p>100% pure, tasteless &amp; odourless cold-pressed castor oil for joint pain, HBP, and kidney detox support.</p>
+                  <ul class="product-benefits">
+                    <li>Joint pain &amp; inflammation comfort</li>
+                    <li>Supports HBP &amp; circulation wellness</li>
+                    <li>Good kidney detoxification support</li>
+                    <li>100% pure, hexane-free cold-pressed</li>
+                  </ul>
+                  <a href="https://wa.me/2347054628347?text=Hello%20Mobile%20Health%20Consultant%2C%20please%20share%20the%20price%20and%20ordering%20details%20for%20Organic%20Nature%20Castor%20Oil." target="_blank" rel="noopener" class="btn btn--primary">
+                    Get Price &amp; Order
+                  </a>
+                </div>
+              </article>
             </div>
-            <div class="product-body">
-              <span class="product-tag">100% Cold-Pressed · Hexane-Free</span>
-              <h3>Organic Nature Castor Oil</h3>
-              <p>100% pure, tasteless &amp; odourless cold-pressed castor oil for joint pain, HBP, and kidney detox support.</p>
-              <ul class="product-benefits">
-                <li>Joint pain &amp; inflammation comfort</li>
-                <li>Supports HBP &amp; circulation wellness</li>
-                <li>Good kidney detoxification support</li>
-                <li>100% pure, hexane-free cold-pressed</li>
-              </ul>
-              <a href="https://wa.me/2347054628347?text=Hello%20Mobile%20Health%20Consultant%2C%20please%20share%20the%20price%20and%20ordering%20details%20for%20Organic%20Nature%20Castor%20Oil." target="_blank" rel="noopener" class="btn btn--primary">
-                Get Price &amp; Order
-              </a>
+
+            <div class="swiper-slide">
+              <article class="product-item">
+                <div class="product-thumb product-thumb--cover">
+                  <img src="assets/sugar-jar.jpg" alt="Sugar Powder Solution from Mobile Health Consultant nutritional products range">
+                </div>
+                <div class="product-body">
+                  <span class="product-tag">Daily Nutritional Blend</span>
+                  <h3>Sugar Powder Solution</h3>
+                  <p>Our signature nutritional blend formulated to support balanced daily nutrition and healthy everyday energy.</p>
+                  <ul class="product-benefits">
+                    <li>Easy to mix into your daily routine</li>
+                    <li>Supports balanced daily nutrition</li>
+                    <li>Guidance from Rev. Sr. Marcellina’s team</li>
+                    <li>Available for pickup or delivery</li>
+                  </ul>
+                  <a href="https://wa.me/2347054628347?text=Hello%20Mobile%20Health%20Consultant%2C%20please%20share%20the%20price%20and%20ordering%20details%20for%20Sugar%20Powder%20Solution." target="_blank" rel="noopener" class="btn btn--primary">
+                    Get Price &amp; Order
+                  </a>
+                </div>
+              </article>
             </div>
-          </article>
+          </div>
+
+          <div class="swiper-pagination" id="products-pagination"></div>
         </div>
       </div>
     </section>
@@ -783,6 +839,7 @@
                   <option value="Vitamin B Complex (Price & Order)">Vitamin B Complex (Price &amp; Order)</option>
                   <option value="Organic Fruits Elite Extra (Price & Order)">Organic Fruits Elite Extra (Price &amp; Order)</option>
                   <option value="Organic Nature Castor Oil (Price & Order)">Organic Nature Castor Oil (Price &amp; Order)</option>
+                  <option value="Sugar Powder Solution (Price & Order)">Sugar Powder Solution (Price &amp; Order)</option>
                   <option value="Book: QRMA & Nutritional Food Plan">Book: QRMA &amp; Nutritional Food Plan</option>
                   <option value="6-Month Certificate Course (Minna)">6-Month Certificate Course (Minna)</option>
                   <option value="QRMA Wellness Screening">QRMA Wellness Screening</option>
@@ -957,6 +1014,7 @@
     </div>
   </div>
 
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

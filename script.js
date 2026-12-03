@@ -169,6 +169,38 @@
     });
   }
 
+  // Timothy Ricks style Swiper.js product slider
+  if (typeof window.Swiper === 'function' && document.querySelector('.products-swiper')) {
+    new window.Swiper('.products-swiper', {
+      slidesPerView: 1.12,
+      spaceBetween: 16,
+      speed: 650,
+      grabCursor: true,
+      watchSlidesProgress: true,
+      keyboard: {
+        enabled: true,
+      },
+      navigation: {
+        nextEl: '#products-next',
+        prevEl: '#products-prev',
+      },
+      pagination: {
+        el: '#products-pagination',
+        clickable: true,
+      },
+      breakpoints: {
+        640: {
+          slidesPerView: 2.1,
+          spaceBetween: 20,
+        },
+        1024: {
+          slidesPerView: 3,
+          spaceBetween: 24,
+        },
+      },
+    });
+  }
+
   // Conversion Popups: Exit-Intent & 80% Scroll (with 24-hour dismissal cooldown)
   const popup = document.getElementById('mhc-popup');
   const popupClose = document.getElementById('mhc-modal-close');
